@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop</title>
+    <script src="https://unpkg.com/htmlincludejs"></script>
+    <link rel="stylesheet" href="assets/libs/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<main>
+    <include src="parts/navigation.html"></include>
+    <include src="parts/hero.html"></include>
+    <include src="parts/live.html"></include>
+    <include src="parts/menu.html"></include>
+</main>
+<script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9H"></script>
+<script>
+  // Video overlay play/pause
+  const v = document.getElementById('demoVideo');
+  const playBtn = document.querySelector('.video__play');
+  if (v && playBtn) {
+    playBtn.addEventListener('click', () => {
+      if (v.paused) { v.play(); playBtn.classList.add('is-hidden'); }
+      else { v.pause(); playBtn.classList.remove('is-hidden'); }
+    });
+    v.addEventListener('pause', () => playBtn.classList.remove('is-hidden'));
+    v.addEventListener('play', () => playBtn.classList.add('is-hidden'));
+  }
+</script>
+</body>
+</html>
