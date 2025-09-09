@@ -1,0 +1,11 @@
+
+@import "../_vars";
+@import "../_mixins";
+#banner{ @extend %torn-bottom; color:#fff; min-height:520px;   padding:8rem 0 4rem;
+;
+  background: url(../img/header-bg.jpg) center/cover no-repeat ;
+  .container{ @include container(450px); margin-top:10%; margin-left:20%; right:18% }
+  .banner-text_top{ text-transform:uppercase; letter-spacing:.14em; font-weight:400 }
+  .banner-text_bottom{ font-size: clamp(2.1rem, 3.4vw + 1rem, 3.8rem); line-height:1.08; font-weight:600; margin:.4rem 0 1.2rem }
+  .banner-btn{ background:#fff; border:1px solid $gold; color:#000; padding:.8rem 1.6rem; border-radius:9999px; font-weight:600;
+    &:hover{ background:$gold-600; border-color:$gold-600; color:#fff } } }

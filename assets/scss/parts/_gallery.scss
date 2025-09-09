@@ -1,0 +1,9 @@
+
+@import "../_vars";
+@import "../_mixins";
+#gallery{ .container{ @include container($container-narrow) }
+  .gallery-container{ display:grid; grid-template-columns:1fr 1.6fr; gap:1.5rem; justify-content:center; align-items:start; }
+  .gallery-container_left{ display:grid; gap:1.5rem }
+  .gallery-container_right{ display:grid; grid-template-rows:auto auto; gap:1.5rem }
+  .gallery-container_right_bottom{ display:grid; grid-template-columns:1fr 1fr; gap:1.5rem }
+  .gallery-container img{ width:100%; height:auto; border-radius:14px; box-shadow:$shadow; object-fit:cover } }
