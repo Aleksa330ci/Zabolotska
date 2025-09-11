@@ -1,0 +1,10 @@
+
+@import "../_vars";
+@import "../_mixins";
+#nav-section{ position:absolute; top:0; left:0; right:0; z-index:50; color:#fff;
+  .row{ display:grid; grid-template-columns:1fr 1fr; align-items:center;
+    > div:first-child a img{ height:42px; width:auto }
+    > div:last-child{ display:flex; flex-direction:column; align-items:flex-end; gap:.25rem;
+      > div:first-child{ display:flex; justify-content:flex-end; gap:24px; color:#fff; margin:.5rem 0 .25rem; font-weight:600; }
+      > nav.nav{ display:flex; justify-content:flex-end; gap:2rem;
+        a{ color:#fff; text-decoration:none; text-transform:uppercase;  font-weight:600; &:hover{ opacity:.85 } } } } } }

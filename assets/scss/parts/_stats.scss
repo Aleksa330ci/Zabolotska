@@ -1,0 +1,10 @@
+
+@import "../_vars";
+@import "../_mixins";
+#stats{ background:$gold; color:#fff;
+  .row-title_header, .row-title_description{ color:#fff }
+  .cols{ display:grid; grid-template-columns:1fr 1fr; gap:3rem; margin-bottom:1rem }
+  .numbers{ display:grid; grid-template-columns:repeat(4,1fr); gap:1.25rem; text-align:center }
+  .num{ font-size:2.4rem; font-weight:800; line-height:1.1 }
+  .label{ opacity:.92 }
+  @include respond(sm){ .numbers{ grid-template-columns:repeat(2,1fr) } } }

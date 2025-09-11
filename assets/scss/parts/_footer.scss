@@ -1,0 +1,17 @@
+
+@import "../_vars";
+@import "../_mixins";
+#footer{ @extend %torn-top; position:relative; color:#fff; height: 500px;
+  background: url(../img/footer-bg.jpg) no-repeat center center / cover;
+  padding:12rem 0 2.5rem;
+  .container{ @include container($container-max) }
+  .columns{ display:grid; grid-template-columns:1.2fr 1fr .8fr; gap:2remж; margin-top: .5rem; }
+  .newsletter{ display:flex; gap:.5rem }
+  input[type="email"]{ flex:1; padding:.85rem 1rem;  border:0; outline:0; background:#fff; color:#000 }
+  .newsletter button{ padding:.85rem; border:0; background:$gold; color:#fff; font-weight:500; &:hover{ background:$gold-600 } }
+  .copyright{ opacity:.92; margin-top:2rem; text-align:center ; font-size: .9rem;  &:before{content:"";    display:block; height:1px; background: rgba(255,255,255,.15); margin: 1.25rem 0 1rem;   }}
+  .social{ display:flex; gap:.6rem; margin-top: 1rem; align-items:center;}
+ .social__link{display:inline-flex !important;  width:auto; height:auto; color:rgba(255,255,255,.92); transition:transform .12s ease, color .12s ease; svg{ width:24px; height:24px; flex:0 0 auto; } svg *, svg { fill: currentColor; stroke: currentColor; } &:hover{ color:#c1933a; transform: translateY(-1px); } &:focus-visible{ outline:2px solid rgba(255,255,255,.6); outline-offset:2px; border-radius:6px; }
+  }
+}
+ 

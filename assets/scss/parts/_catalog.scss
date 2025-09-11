@@ -1,0 +1,19 @@
+
+@import "../_vars";
+@import "../_mixins";
+
+#catalog { background: url(../img/menu-bg.jpg);
+  .catalog-container {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem;   }   
+    .catalog-item {font-size: 1.2rem; box-shadow: 0 10px 30px rgba(182, 136, 52, .2); background: #fff; padding: 2rem; border-radius: 1rem;
+
+    > .d-flex,                     
+    > .catalog-item__row,            
+    > div:first-child {             
+      display: flex; align-items: center; justify-content: space-between;  gap: 1rem; margin-bottom: .5rem; }  
+    .catalog-item_title { margin: 0;  font-weight: 800; line-height: 1.1;    }    
+    .catalog-item_price { margin: 0;  font-weight: 800; color: #B78833; white-space: nowrap; }
+    .catalog-item_description { font-size: .8rem; font-weight: 300; margin: 0; 
+    }
+  }
+}
